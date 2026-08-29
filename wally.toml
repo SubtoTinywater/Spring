@@ -1,0 +1,11 @@
+[package]
+name = "subtotinywater/spring"
+description = "Smooth Spring Module"
+license = "MIT"
+authors = ["Ugomba Ike - Amaechi!"]
+version = "0.1.0"
+registry = "https://github.com/UpliftGames/wally-index"
+realm = "shared"
+exclude = ["aftman.toml"]
+
+[dependencies]
